@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+ACCESSIBILITY.md
+DEMO_GUIDE.md
+DESIGN_RATIONALE.md
+TESTING_REPORT.md
