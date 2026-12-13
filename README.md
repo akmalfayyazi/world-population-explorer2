@@ -1,6 +1,6 @@
 # World Population Explorer
 
-Information Visualization · Group 07 Pemula · Track D, Assignment 2 Dashboard
+Information Visualization · Group 06 MUNGKENNN · Track D, Assignment 2 Dashboard
 
 This standalone React and Vite project extends the earlier view-only Vega-Lite dashboard. It preserves the original geography, ranking, World series and Indonesia focus. It adds coordinated filters, country comparisons, six continents and keyboard-accessible data exploration. The original dashboard is unchanged.
 
